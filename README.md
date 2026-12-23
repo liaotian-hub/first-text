@@ -7,4 +7,4 @@
 - 正在学 GitHub
 
 ## 计划
-- [ ] 上传第一个 Python 脚本
+- [x] 上传第一个 Python 脚本
