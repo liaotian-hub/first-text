@@ -1,0 +1,12 @@
+# Secrets & credentials (security hardening 2026-12-29: never commit these)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*
+*secret*
+
+# OS metadata
+.DS_Store
+Thumbs.db
